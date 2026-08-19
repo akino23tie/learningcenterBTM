@@ -1,0 +1,1 @@
+<h6 class="m-0 font-weight-bold text-primary">Informasi Artikel</h6>

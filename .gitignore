@@ -1,0 +1,34 @@
+# =========================
+# IDE / Editor
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# OS
+# =========================
+Thumbs.db
+.DS_Store
+
+# =========================
+# CodeIgniter Logs
+# =========================
+application/logs/*
+!application/logs/index.html
+
+# =========================
+# CodeIgniter Cache
+# =========================
+application/cache/*
+!application/cache/index.html
+
+# =========================
+# Environment / Secrets
+# =========================
+.env
+.env.*
+
+# =========================
+# Composer dependencies
+# =========================
+vendor/
